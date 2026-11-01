@@ -76,6 +76,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://hub.xerj.org/contributors/mehmodulhaq570">
+    <img src="https://hub.xerj.org/contributors/mehmodulhaq570/badge.svg" alt="XERJ Corpus Hub contributor" />
+  </a>
+</p>
+
 ---
 
 ## &#128279; Connect
