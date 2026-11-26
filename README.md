@@ -16,8 +16,8 @@
 
 - Master's student in **Data Science**
 - Researcher at **Data Science Lab (DSL), KICS UET Lahore**
-- Working as **GET Engineering Officer at NESPAK**
-- Modernizing the **NESPAK HR Portal**
+- Previously worked as **GET Engineering Officer at NESPAK**
+- Currently working as Researcher in **14labs Pakistan**
 - Interests: **AI, predictive modeling, energy forecasting, full-stack systems, and cloud**
 
 ---
@@ -26,9 +26,9 @@
 
 | Focus | Work |
 | --- | --- |
-| NESPAK HR Portal | Full system upgrade and frontend improvement |
 | AI & Energy Forecasting | Research projects using ML and predictive modeling |
 | Scalable ML Apps | Data-driven applications with usable interfaces |
+| NESPAK HR Portal | Full system upgrade and frontend improvement |
 
 ---
 
