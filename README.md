@@ -34,20 +34,14 @@
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td><a href="https://github.com/mehmoodulhaq570/LightLine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=LightLine&theme=transparent&hide_border=true" alt="LightLine" /></a></td>
-    <td><a href="https://github.com/mehmoodulhaq570/DoiHunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=DoiHunter&theme=transparent&hide_border=true" alt="DoiHunter" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/CodesAngel/SeoulMate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=SeoulMate&theme=transparent&hide_border=true" alt="SeoulMate" /></a></td>
-    <td><a href="https://github.com/mehmoodulhaq570/CropVerity"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=CropVerity&theme=transparent&hide_border=true" alt="CropVerity" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/mehmoodulhaq570/Jarvis-Voice-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=Jarvis-Voice-Assistant&theme=transparent&hide_border=true" alt="Jarvis Voice Assistant" /></a></td>
-    <td><a href="https://github.com/CodesAngel/WifiX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=WifiX&theme=transparent&hide_border=true" alt="WifiX" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/mehmoodulhaq570/LightLine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=LightLine&description_lines_count=2&title_color=4493f8&text_color=9198a1&icon_color=9198a1&border_color=3d444d&bg_color=00000000" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=LightLine&description_lines_count=2&title_color=0969da&text_color=59636e&icon_color=59636e&border_color=d1d9e0&bg_color=00000000" alt="LightLine" /></picture></a>
+  <a href="https://github.com/mehmoodulhaq570/DoiHunter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=DoiHunter&description_lines_count=2&title_color=4493f8&text_color=9198a1&icon_color=9198a1&border_color=3d444d&bg_color=00000000" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=DoiHunter&description_lines_count=2&title_color=0969da&text_color=59636e&icon_color=59636e&border_color=d1d9e0&bg_color=00000000" alt="DoiHunter" /></picture></a>
+  <a href="https://github.com/CodesAngel/SeoulMate"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=SeoulMate&description_lines_count=2&title_color=4493f8&text_color=9198a1&icon_color=9198a1&border_color=3d444d&bg_color=00000000" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=SeoulMate&description_lines_count=2&title_color=0969da&text_color=59636e&icon_color=59636e&border_color=d1d9e0&bg_color=00000000" alt="SeoulMate" /></picture></a>
+  <a href="https://github.com/mehmoodulhaq570/CropVerity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=CropVerity&description_lines_count=2&title_color=4493f8&text_color=9198a1&icon_color=9198a1&border_color=3d444d&bg_color=00000000" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=CropVerity&description_lines_count=2&title_color=0969da&text_color=59636e&icon_color=59636e&border_color=d1d9e0&bg_color=00000000" alt="CropVerity" /></picture></a>
+  <a href="https://github.com/mehmoodulhaq570/Jarvis-Voice-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=Jarvis-Voice-Assistant&description_lines_count=2&title_color=4493f8&text_color=9198a1&icon_color=9198a1&border_color=3d444d&bg_color=00000000" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=Jarvis-Voice-Assistant&description_lines_count=2&title_color=0969da&text_color=59636e&icon_color=59636e&border_color=d1d9e0&bg_color=00000000" alt="Jarvis-Voice-Assistant" /></picture></a>
+  <a href="https://github.com/CodesAngel/WifiX"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=WifiX&description_lines_count=2&title_color=4493f8&text_color=9198a1&icon_color=9198a1&border_color=3d444d&bg_color=00000000" /><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=WifiX&description_lines_count=2&title_color=0969da&text_color=59636e&icon_color=59636e&border_color=d1d9e0&bg_color=00000000" alt="WifiX" /></picture></a>
+</p>
 
 <p align="center"><a href="https://github.com/mehmoodulhaq570?tab=repositories"><b>View all repositories →</b></a></p>
 
