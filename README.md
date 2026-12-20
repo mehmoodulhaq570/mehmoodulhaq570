@@ -36,16 +36,16 @@
 
 <table>
   <tr>
-    <td><a href="https://github.com/mehmoodulhaq570/LightLine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=LightLine&theme=github_dark&hide_border=true" alt="LightLine" /></a></td>
-    <td><a href="https://github.com/mehmoodulhaq570/DoiHunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=DoiHunter&theme=github_dark&hide_border=true" alt="DoiHunter" /></a></td>
+    <td><a href="https://github.com/mehmoodulhaq570/LightLine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=LightLine&theme=transparent&hide_border=true" alt="LightLine" /></a></td>
+    <td><a href="https://github.com/mehmoodulhaq570/DoiHunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=DoiHunter&theme=transparent&hide_border=true" alt="DoiHunter" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/CodesAngel/SeoulMate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=SeoulMate&theme=github_dark&hide_border=true" alt="SeoulMate" /></a></td>
-    <td><a href="https://github.com/mehmoodulhaq570/CropVerity"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=CropVerity&theme=github_dark&hide_border=true" alt="CropVerity" /></a></td>
+    <td><a href="https://github.com/CodesAngel/SeoulMate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=SeoulMate&theme=transparent&hide_border=true" alt="SeoulMate" /></a></td>
+    <td><a href="https://github.com/mehmoodulhaq570/CropVerity"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=CropVerity&theme=transparent&hide_border=true" alt="CropVerity" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/mehmoodulhaq570/Jarvis-Voice-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=Jarvis-Voice-Assistant&theme=github_dark&hide_border=true" alt="Jarvis Voice Assistant" /></a></td>
-    <td><a href="https://github.com/CodesAngel/WifiX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=WifiX&theme=github_dark&hide_border=true" alt="WifiX" /></a></td>
+    <td><a href="https://github.com/mehmoodulhaq570/Jarvis-Voice-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=Jarvis-Voice-Assistant&theme=transparent&hide_border=true" alt="Jarvis Voice Assistant" /></a></td>
+    <td><a href="https://github.com/CodesAngel/WifiX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=WifiX&theme=transparent&hide_border=true" alt="WifiX" /></a></td>
   </tr>
 </table>
 
@@ -76,8 +76,8 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=mehmoodulhaq570&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehmoodulhaq570&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=mehmoodulhaq570&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehmoodulhaq570&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
 </p>
 
 ---
