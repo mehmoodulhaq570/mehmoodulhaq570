@@ -28,7 +28,7 @@
 ## About
 
 - Master's student in **Data Science**, researcher at **Data Science Lab (DSL), KICS UET Lahore**
-- Researcher at **[14labs Pakistan](https://14labs.co)** · maintainer of **[CodesAngel](https://github.com/CodesAngel)**
+- ML Engineer at **[14labs Pakistan](https://14labs.co)** · maintainer of **[CodesAngel](https://github.com/CodesAngel)**
 - Previously **GET Engineering Officer at NESPAK**, where I worked on the NESPAK HR Portal
 - Interests: energy and solar forecasting, crop yield estimation, air quality, computer vision
 
