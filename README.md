@@ -1,109 +1,85 @@
 <div align="center">
-  <h1>Hola amigo! Cómo estás? 👋</h1>
-  <p><em>Building intelligent systems that connect research, data science, and real-world engineering.</em></p>
-  <p>
-    <img src="https://img.shields.io/badge/Python-0E75B6?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/Machine%20Learning-F59E0B?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine Learning" />
-    <img src="https://img.shields.io/badge/Data%20Science-16A34A?style=for-the-badge&logo=pandas&logoColor=white" alt="Data Science" />
-    <img src="https://img.shields.io/badge/.NET%20%2F%20C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET and C Sharp" />
-  </p>
-  <p align="center">
-    <img src="./assets/funny-coder-optimized.gif" width="360" alt="Funny coder animation" />
-  </p>
+
+# Mehmood Ul Haq
+
+**Data Scientist · ML Researcher · Software Engineer**
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&height=32&lines=Forecasting+energy%2C+crops+and+air+quality;Building+developer+tools+in+Rust+and+Python;Shipping+open-source+software" alt="Forecasting energy, crops and air quality. Building developer tools in Rust and Python." />
+
+<p>
+  <a href="https://linkedin.com/in/mehmodulhaq570"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="48" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:mehmoodulhaq570@gmail.com"><img src="./assets/icons/email.svg" width="48" alt="Email" /></a>&nbsp;
+  <a href="https://mehmoodulhaq570.netlify.app"><img src="./assets/icons/portfolio.svg" width="48" alt="Portfolio" /></a>&nbsp;
+  <a href="https://kaggle.com/mehmoodulhaq570"><img src="./assets/icons/kaggle.svg" width="48" alt="Kaggle" /></a>&nbsp;
+  <a href="https://medium.com/@mehmoodulhaq570"><img src="./assets/icons/medium.svg" width="48" alt="Medium" /></a>&nbsp;
+  <a href="https://www.instagram.com/mehmoodulhaq570"><img src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif" width="48" alt="Instagram" /></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=mehmoodulhaq570&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+
+<img src="./assets/funny-coder-optimized.gif" width="220" alt="Coder animation" />
+
 </div>
 
-## &#127919; About Me
+## About
 
-- Master's student in **Data Science**
-- Researcher at **Data Science Lab (DSL), KICS UET Lahore**
-- Previously worked as **GET Engineering Officer at NESPAK**
-- Currently working as Researcher in **14labs Pakistan**
-- Interests: **AI, predictive modeling, energy forecasting, full-stack systems, and cloud**
+- Master's student in **Data Science**, researcher at **Data Science Lab (DSL), KICS UET Lahore**
+- Researcher at **[14labs Pakistan](https://14labs.co)** · maintainer of **[CodesAngel](https://github.com/CodesAngel)**
+- Previously **GET Engineering Officer at NESPAK**, where I worked on the NESPAK HR Portal
+- Interests: energy and solar forecasting, crop yield estimation, air quality, computer vision
 
----
+## Featured Projects
 
-## &#128161; Currently Working On
+<table>
+  <tr>
+    <td><a href="https://github.com/mehmoodulhaq570/LightLine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=LightLine&theme=github_dark&hide_border=true" alt="LightLine" /></a></td>
+    <td><a href="https://github.com/mehmoodulhaq570/DoiHunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=DoiHunter&theme=github_dark&hide_border=true" alt="DoiHunter" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/CodesAngel/SeoulMate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=SeoulMate&theme=github_dark&hide_border=true" alt="SeoulMate" /></a></td>
+    <td><a href="https://github.com/mehmoodulhaq570/CropVerity"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=CropVerity&theme=github_dark&hide_border=true" alt="CropVerity" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mehmoodulhaq570/Jarvis-Voice-Assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mehmoodulhaq570&repo=Jarvis-Voice-Assistant&theme=github_dark&hide_border=true" alt="Jarvis Voice Assistant" /></a></td>
+    <td><a href="https://github.com/CodesAngel/WifiX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CodesAngel&repo=WifiX&theme=github_dark&hide_border=true" alt="WifiX" /></a></td>
+  </tr>
+</table>
 
-| Focus | Work |
+<p align="center"><a href="https://github.com/mehmoodulhaq570?tab=repositories"><b>View all repositories →</b></a></p>
+
+## Research & Forecasting
+
+| Project | Focus |
 | --- | --- |
-| AI & Energy Forecasting | Research projects using ML and predictive modeling |
-| Scalable ML Apps | Data-driven applications with usable interfaces |
-| NESPAK HR Portal | Full system upgrade and frontend improvement |
+| [SolarForecasting](https://github.com/mehmoodulhaq570/SolarForecasting) | Weighted ensemble models for solar forecasting in Lahore |
+| [PowerGrid-Planner](https://github.com/mehmoodulhaq570/PowerGrid-Planner) | Day-ahead demand forecasting and risk-aware load shedding for 40 feeders |
+| [FieldProof](https://github.com/mehmoodulhaq570/FieldProof) | Field-level wheat yield forecasts with uncertainty |
+| [AQI-Lahore](https://github.com/mehmoodulhaq570/AQI-Lahore) | Evolutionary models on Lahore air quality |
+| [Smart-Fire-System](https://github.com/mehmoodulhaq570/Smart-Fire-System-Yolov11n) | YOLOv11n benchmarked on 20,000+ fire images |
 
----
+## Python Packages
 
-## &#128736; Tech Stack
+`pip install` [smart-datalyzer](https://pypi.org/project/smart-datalyzer/) · [cite-master](https://pypi.org/project/cite-master/) · [doi-hunter](https://pypi.org/project/doi-hunter/)
+
+## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,react,vue,tailwind,js,ts,html,css,fastapi,nodejs,cs,dotnet,aws,gcp,git,github,linux,vscode" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,rust,cs,dotnet,fastapi&perline=8" alt="Python, PyTorch, TensorFlow, scikit-learn, Rust, C#, .NET, FastAPI" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,tailwind,nodejs,aws,gcp,git,linux&perline=9" alt="JavaScript, TypeScript, React, Tailwind, Node.js, AWS, GCP, Git, Linux" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET" />
-</p>
-
----
-
-## &#128193; Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| **NESPAK HR Portal Redesign** | Modernizing HR portal workflows and interface | C#, ASP.NET, SQL Server |
-| **Energy Forecasting Using ML** | Short, medium, and long-term energy demand forecasting | Python, ML |
-| **Smart Fire System** | Fire detection with YOLOv11, sensors, and control logic | Computer Vision, IoT |
-| **SeoulMate** | AI-powered K-drama recommendation and personalized companion system | AI, NLP |
-| **WifiX** | Same-network file transfer app with a clean transfer workflow | React, Python, FastAPI |
-| **Datalyzer** | Dataset cleaning, analysis, and visualization toolkit | Python, Analytics |
-
----
-
-## &#128202; GitHub Snapshot
-
-| Profile | Languages |
-| --- | --- |
-| Builder focused on AI, data science, frontend, and full-stack systems. | Python, JavaScript, TypeScript, C#, SQL, HTML, CSS |
+## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/mehmoodulhaq570?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
-  </a>
-  <a href="https://github.com/mehmoodulhaq570">
-    <img src="https://komarev.com/ghpvc/?username=mehmoodulhaq570&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://hub.xerj.org/contributors/mehmodulhaq570">
-    <img src="https://hub.xerj.org/contributors/mehmodulhaq570/badge.svg" alt="XERJ Corpus Hub contributor" />
-  </a>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=mehmoodulhaq570&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehmoodulhaq570&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
 
 ---
 
-## &#128279; Connect
-
 <p align="center">
-  <a href="https://linkedin.com/in/mehmodulhaq570">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mehmoodulhaq570@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/mehmoodulhaq570">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://kaggle.com/mehmoodulhaq570">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-  <a href="https://medium.com/@mehmoodulhaq570">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Open to collaboration on AI, ML, data science, frontend, and full-stack projects.</strong>
+  <a href="https://hub.xerj.org/contributors/mehmodulhaq570"><img src="https://hub.xerj.org/contributors/mehmodulhaq570/badge.svg" alt="XERJ Corpus Hub contributor" /></a>
+  <br/>
+  <i>Open to collaboration on ML research, forecasting and open-source tools.</i>
 </p>
