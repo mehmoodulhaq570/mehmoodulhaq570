@@ -1,7 +1,5 @@
 <div align="center">
 
-# Mehmood Ul Haq
-
 **Data Scientist · ML Researcher · Software Engineer**
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&height=32&lines=Forecasting+energy%2C+crops+and+air+quality;Building+developer+tools+in+Rust+and+Python;Shipping+open-source+software" alt="Forecasting energy, crops and air quality. Building developer tools in Rust and Python." />
