@@ -15,9 +15,13 @@
   <a href="https://www.instagram.com/mehmoodulhaq570"><img src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif" width="48" alt="Instagram" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=mehmoodulhaq570&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+<p><img src="./assets/funny-coder-optimized.gif" width="300" alt="Coder animation" /></p>
 
-<img src="./assets/funny-coder-optimized.gif" width="220" alt="Coder animation" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=mehmoodulhaq570&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/mehmoodulhaq570?tab=followers"><img src="https://img.shields.io/github/followers/mehmoodulhaq570?label=Followers&style=flat-square&color=0e75b6" alt="Followers" /></a>
+  <a href="https://github.com/mehmoodulhaq570?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/mehmoodulhaq570?affiliations=OWNER&label=Stars&style=flat-square&color=0e75b6" alt="Stars" /></a>
+</p>
 
 </div>
 
